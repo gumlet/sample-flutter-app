@@ -70,8 +70,10 @@ class _ConfigurationScreenState extends State<ConfigurationScreen> {
                   _buildTextField('Video URL', _videoUrlController),
                   const SizedBox(height: 12),
                   _buildTextField('DRM License URL (Optional)', _drmUrlController),
-                  const SizedBox(height: 12),
-                  _buildTextField('Certificate URL (Required for DRM)', _certUrlController),
+                  if (Theme.of(context).platform != TargetPlatform.android) ...[
+                    const SizedBox(height: 12),
+                    _buildTextField('Certificate URL (Required for Apple FairPlay DRM)', _certUrlController),
+                  ],
                   const SizedBox(height: 16),
                   SwitchListTile(
                     title: const Text('Show Player Controls'),
@@ -106,14 +108,6 @@ class _ConfigurationScreenState extends State<ConfigurationScreen> {
             const Center(
               child: Text('Powered by Gumlet', style: TextStyle(color: Colors.grey, fontSize: 12)),
             ),
-            Center(
-              child: TextButton(
-                onPressed: () {
-                  // Show debug logs stub
-                },
-                child: const Text('Show Debug Logs', style: TextStyle(color: Colors.grey, fontSize: 12)),
-              ),
-            )
           ],
         ),
       ),
