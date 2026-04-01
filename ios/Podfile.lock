@@ -1,0 +1,22 @@
+PODS:
+  - Flutter (1.0.0)
+  - gumlet_video_player (1.0.3):
+    - Flutter
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - gumlet_video_player (from `.symlinks/plugins/gumlet_video_player/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  gumlet_video_player:
+    :path: ".symlinks/plugins/gumlet_video_player/ios"
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  gumlet_video_player: 571587b0a288730dbbe9e367ae949e0a49aaa983
+
+PODFILE CHECKSUM: 251cb053df7158f337c0712f2ab29f4e0fa474ce
+
+COCOAPODS: 1.16.2
