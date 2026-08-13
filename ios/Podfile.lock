@@ -1,6 +1,6 @@
 PODS:
   - Flutter (1.0.0)
-  - gumlet_video_player (1.0.3):
+  - gumlet_video_player (1.1.2):
     - Flutter
 
 DEPENDENCIES:
@@ -15,7 +15,7 @@ EXTERNAL SOURCES:
 
 SPEC CHECKSUMS:
   Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
-  gumlet_video_player: 571587b0a288730dbbe9e367ae949e0a49aaa983
+  gumlet_video_player: 77d916f081fef31bc02805d798e799754ab54c0d
 
 PODFILE CHECKSUM: 251cb053df7158f337c0712f2ab29f4e0fa474ce
 

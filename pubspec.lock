@@ -79,10 +79,10 @@ packages:
     dependency: "direct main"
     description:
       name: gumlet_video_player
-      sha256: b8bc970561e469d092b69ce5b7381f270ee3567976d13bc70aeda74c7207b8e3
+      sha256: "5c4c00620a43717116483f7dab0e15ca6816c682847995d811110383e4306387"
       url: "https://pub.dev"
     source: hosted
-    version: "1.0.3"
+    version: "1.1.2"
   leak_tracker:
     dependency: transitive
     description:
